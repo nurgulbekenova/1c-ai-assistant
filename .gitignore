@@ -1,0 +1,22 @@
+node_modules/
+# Зависимости Node.js
+node_modules/
+
+# Конфиденциальные настройки
+.env
+.env.*
+!.env.example
+
+# Логи
+*.log
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Настройки редактора
+.vscode/
+
+# Сформированные отчёты
+AI-financial-report.txt
+financial-report.txt

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>1C AI Assistant</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <!-- Боковое меню -->
+        <aside class="sidebar">
+
+            <div class="sidebar__logo">
+                <div class="sidebar__logo-icon">
+                    <i data-lucide="brain-circuit"></i>
+                </div>
+
+                <div class="sidebar__logo-text">
+                    <h2>1C AI Assistant</h2>
+                    <p>Интеллектуальный модуль</p>
+                </div>
+            </div>
+
+            <nav class="sidebar__nav">
+
+                <p class="sidebar__label">
+                    Рабочее пространство
+                </p>
+
+                <ul class="sidebar__list">
+
+                    <li>
+                        <button class="sidebar__link active"
+                                data-page="dashboard">
+                            <i data-lucide="layout-dashboard"></i>
+                            <span>Главная</span>
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="sidebar__link"
+                                data-page="assistant">
+                            <i data-lucide="bot"></i>
+                            <span>ИИ-помощник</span>
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="sidebar__link"
+                                data-page="documents">
+                            <i data-lucide="files"></i>
+                            <span>Документы</span>
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="sidebar__link"
+                                data-page="validation">
+                            <i data-lucide="shield-check"></i>
+                            <span>Проверка ошибок</span>
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="sidebar__link"
+                                data-page="finances">
+                            <i data-lucide="chart-no-axes-combined"></i>
+                            <span>Финансовый анализ</span>
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="sidebar__link"
+                                data-page="forecast">
+                            <i data-lucide="trending-up"></i>
+                            <span>Прогнозирование</span>
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="sidebar__link"
+                                data-page="reports">
+                            <i data-lucide="file-chart-column"></i>
+                            <span>Отчёты</span>
+                        </button>
+                    </li>
+
+                    <li>
+                        <button class="sidebar__link"
+                                data-page="settings">
+                            <i data-lucide="settings"></i>
+                            <span>Настройки</span>
+                        </button>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <div class="sidebar__profile">
+                <div class="sidebar__avatar">НБ</div>
+
+                <div class="sidebar__profile-info">
+                    <h3>Бекенова Нургул</h3>
+                    <p>Администратор</p>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- Рабочая область -->
+        <div class="workspace">
+
+            <header class="header">
+
+                <div class="header__left">
+                    <h2 id="page-title">Главная панель</h2>
+                    <p>Интеллектуальная система анализа данных</p>
+                </div>
+
+                <div class="header__right">
+                    <span class="status">
+                        <span class="status__dot"></span>
+                        Демо-режим
+                    </span>
+
+                    <button class="icon-btn"
+                            id="theme-toggle"
+                            aria-label="Переключить тему">
+                        <i data-lucide="sun"></i>
+                    </button>
+                </div>
+
+            </header>
+
+            <!-- Динамический контент -->
+            <main class="dashboard" id="content">
+                <p>Загрузка данных...</p>
+            </main>
+
+            <footer class="footer">
+                1C AI Assistant © 2026 —
+                Учебный проект
+            </footer>
+
+        </div>
+
+    </div>
+
+    <!-- Библиотека иконок -->
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.js"></script>
+
+    <!-- Библиотека графиков -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+    <!-- Markdown Parser -->
+    <script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js"></script>
+
+    <!-- HTML Sanitizer -->
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+
+    <!-- Библиотека распознавания текста -->
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+    <!-- Модуль OCR -->
+    <script src="./js/ocr.js"></script>
+    <script src="./js/ai-report.js"></script>
+    <!-- Основной JavaScript -->
+    <script src="./js/main.js"></script>
+
+</body>
+</html>
